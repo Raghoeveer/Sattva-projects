@@ -321,6 +321,8 @@ button { cursor: pointer; font-family: inherit; }
 .faq-list details[open] summary::after { transform: rotate(45deg); }
 .faq-list details[open] { box-shadow: var(--shadow); }
 .faq-list details > div { padding: 0 24px 20px; color: var(--clr-muted); line-height: 1.65; }
+/* Topic headings inside a grouped FAQ line up with the question column. */
+#faq h3 { max-width: 820px; margin-inline: auto; margin-bottom: 14px; color: var(--clr-primary); }
 
 /* Contact */
 .contact-card { background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-light)); border-radius: var(--radius); padding: 36px; color: #fff; }
