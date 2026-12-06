@@ -235,6 +235,11 @@ button { cursor: pointer; font-family: inherit; }
 .spec-table th { width: 38%; color: var(--clr-primary); font-weight: 600; background: #fbf9f5; }
 .spec-table td { color: var(--clr-text); overflow-wrap: anywhere; }
 .spec-table thead th { background: var(--clr-primary); color: #fff; width: auto; }
+/* Many-column comparison tables: narrow row labels so the data columns get the room. */
+.spec-table.matrix th { width: 12%; }
+.spec-table.matrix th, .spec-table.matrix td { padding: 12px 12px; }
+.spec-table.matrix td { overflow-wrap: normal; }
+@media (max-width: 760px) { .spec-table.matrix { min-width: 680px; } .spec-table.matrix th { width: 110px; } }
 .table-wrap { overflow-x: auto; border-radius: var(--radius); }
 
 /* Gallery */
