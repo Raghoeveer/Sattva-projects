@@ -38,7 +38,7 @@
   ],
   "projects": [
     { "slug": "sattva-aeropolis", "name": "Sattva Aeropolis", "locality": "Boovanahalli, Devanahalli", "corridor": "airport-corridor", "type": "Apartments", "config": "Studio – 3 BHK", "price": "From ₹45.77 L*", "status": "Phase 2 selling" },
-    { "slug": "sattva-city", "name": "Sattva City", "locality": "Doddajala, Airport Road", "corridor": "airport-corridor", "type": "Township", "config": "1 – 4 BHK & penthouses", "price": "From ₹1.79 Cr*", "status": "New launch" },
+    { "slug": "sattva-city", "name": "Sattva City", "locality": "Devanahalli, Airport Road", "corridor": "airport-corridor", "type": "Township", "config": "1 – 4 BHK & penthouses", "price": "From ₹1.96 Cr*", "status": "New launch" },
     { "slug": "sattva-park-cubix", "name": "Sattva Park Cubix", "locality": "Devanahalli Town, NH 207", "corridor": "airport-corridor", "type": "Apartments", "config": "Studio – 3 BHK", "price": "Phase 2 from ₹91 L*", "status": "Ready + Phase 2" },
     { "slug": "sattva-vasanta-cove", "name": "Sattva Vasanta Cove", "locality": "Off Bellary Road, Devanahalli", "corridor": "airport-corridor", "type": "Apartments", "config": "Studio & 1 BHK", "price": "From ₹59 L*", "status": "New launch" },
     { "slug": "sattva-vasanta-skye", "name": "Sattva Vasanta Skye", "locality": "Kannamangala, Bellary Road", "corridor": "airport-corridor", "type": "Township", "config": "Studio – 4 BHK", "price": "From ₹78 L*", "status": "Under construction" },
