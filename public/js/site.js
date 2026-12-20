@@ -74,6 +74,23 @@
   });
 
   // ---- Forms: submit to Web3Forms via fetch, then go to /thank-you/ ----
+  // Project name for the thank-you page's WhatsApp message: the form's own project
+  // field, else the project field of another form on the same project page.
+  function projectQuery(form) {
+    var f = form.querySelector('[name="project"]') || document.querySelector('input[name="project"]');
+    var v = f ? (f.value || '').trim() : '';
+    if (!v || v === 'Another Sattva project' || v === 'Not sure yet') return '';
+    return '?project=' + encodeURIComponent(v);
+  }
+
+  // ---- Thank-you page: name the project in the WhatsApp message ----
+  var waCta = document.getElementById('thankyou-whatsapp-cta');
+  if (waCta) {
+    var proj = (new URLSearchParams(location.search).get('project') || '').replace(/[^\w\s&().,'-]/g, '').trim().slice(0, 80);
+    var waMsg = waCta.getAttribute('data-msg') + (proj ? ' about ' + proj : '') + '.';
+    waCta.href = waCta.href.split('?')[0] + '?text=' + encodeURIComponent(waMsg);
+  }
+
   document.querySelectorAll('[data-enquiry-form]').forEach(function (form) {
     var pageField = form.querySelector('input[name="page"]');
     if (pageField) pageField.value = document.title + ' (' + location.pathname + ')';
@@ -90,7 +107,7 @@
         .then(function (data) {
           if (!data.success) throw new Error(data.message || 'Submission failed');
           if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_page: location.pathname });
-          location.href = '/thank-you/';
+          location.href = '/thank-you/' + projectQuery(form);
         })
         .catch(function () {
           alert('Sorry, that didn’t go through. Please try again, or call us directly.');
